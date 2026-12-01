@@ -90,7 +90,7 @@ Next steps would be stronger date validation, a calibrated retrieval threshold, 
 
 ## Use of AI tools
 
-I used ChatGPT while developing the notebook, debugging code, planning evaluation cases and preparing the documentation. I ran the cells in Colab, checked the outputs, reviewed the failed cases, reran the evaluation after the changes and tested the Gradio interface. The saved evaluation files contain the measured results, not AI-generated estimates of test accuracy.
+ChatGPT was used to support development, debugging, and documentation. I tested the implementation in Google Colab, reviewed the evaluation results, and verified the assistant's functionality.
 
 ## Acknowledgment
 
