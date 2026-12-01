@@ -20,6 +20,27 @@ The main runtime is Colab. `requirements.txt` lists the Python dependencies for 
 - Calculates refund eligibility in Python. Missing evidence leaves the decision unresolved.
 - Requires a separate confirmation before creating a support ticket. A ticket is not a refund approval.
 
+## Interface Preview
+
+Darb Assist provides a bilingual Gradio interface for
+policy questions, refund assessments, and support requests.
+
+### English — Policy Questions
+
+![English Interface](assets/interface_en.png)
+
+### Arabic — Refund Assessment
+
+![Arabic Interface](assets/interface_ar.png)
+
+### Support Ticket Request
+
+![Support Ticket Request](assets/interface_ticket_request.png)
+
+### Support Ticket Created
+
+![Support Ticket Created](assets/interface_ticket_created.png)
+
 ## Workflow
 
 ![Darb Assist architecture](assets/architecture.png)
