@@ -1,0 +1,9 @@
+Metric,Baseline,Improved,Change
+Total Cases,40.0,40.0,0.0
+Passed Cases,38.0,40.0,2.0
+Failed Cases,2.0,0.0,-2.0
+Pass Rate (%),95.0,100.0,5.0
+Model Calls,26.0,26.0,0.0
+Input Tokens,6063.0,6705.0,642.0
+Output Tokens,577.0,597.0,20.0
+Average Latency (s),0.664,0.625,-0.039

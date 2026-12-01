@@ -1,0 +1,3 @@
+run,evaluation_cost_usd,cost_per_1000_cases_usd
+baseline,0.001256,0.031391
+improved,0.001364,0.034099

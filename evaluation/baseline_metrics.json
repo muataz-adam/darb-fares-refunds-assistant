@@ -1,0 +1,16 @@
+{
+  "run": "baseline",
+  "timestamp": "2026-12-01T20:06:04.056629+00:00",
+  "provider": "OpenAI",
+  "model": "gpt-4o-mini",
+  "top_k": 3,
+  "cases": 40,
+  "passed": 38,
+  "failed": 2,
+  "pass_rate": 95.0,
+  "model_calls": 26,
+  "input_tokens": 6063,
+  "output_tokens": 577,
+  "average_latency_seconds": 0.664,
+  "usage_missing_cases": 0
+}
