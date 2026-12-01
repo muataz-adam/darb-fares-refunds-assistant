@@ -1,0 +1,11 @@
+openai
+langchain-core
+langchain-openai
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+pydantic>=2
+gradio
+pandas
+matplotlib
