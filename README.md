@@ -115,8 +115,9 @@ ChatGPT was used to support development, debugging, and documentation. I tested 
 
 ## Acknowledgment
 
-This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at SDAIA Academy.
+This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at [SDAIA Academy](https://sdaiaacademy.github.io/ae-203/).
 
-[SDAIA Academy — GitHub](https://github.com/SDAIAAcademy) · [AE-203 course repository](https://github.com/SDAIAAcademy/ae-203)
+- [Official Course Repository — AE-203](https://github.com/SDAIAAcademy/ae-203)
+- [SDAIA Academy — GitHub](https://github.com/SDAIAAcademy)
 
 **Developed by:** Muataz Adam Fallatah — Artificial Intelligence
